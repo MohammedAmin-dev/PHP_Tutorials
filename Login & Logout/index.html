@@ -1,0 +1,45 @@
+<html>
+ <head>
+ <meta name='viewport' content="width=device-width,initial-scale=1">
+ <title>Student Registration Form</title>
+ </head>
+   <body>
+   <h1>Student Registartion Page</h1>
+   <form name='' method="post" action='register.php'>
+   Full Name :
+   <input type="text" name="name" placeholder="Enter Full Name" required>
+   <br>
+   Department : 
+   <select name="department">
+   <option value='' disabled selected>Choose Your Department</option>
+   <optgroup>
+   <option value='ICT'>ICT</option>
+   <option value='Computer Science'>Computer Science</option>
+   <option value='Software Engineering'>Software Engineering</option>
+   <option value='Information System'>Information System</option>
+   </optgroup>
+   <optgroup>
+   <option value="Civil Engineering">Civil Engineering</option>
+   <option value="Chemical Engineering">Chemical Engineering</option>
+   <option value="Mechanical Engineering">Mechanical Engineering</option>
+   </optgroup>
+   
+   </select>
+   <br>
+    Year :
+   <select name="year">
+   <option value='' selected disabled>Select Your Year</option>
+   <option value="Freshman">Freshman</option>
+   <option value="2nd Year">2nd Year</option>
+   <option value="3rd year">3rd Year</option>
+   <option value="4th year">4th Year</option>
+   <option value="GC">GC</option>
+   </select>
+   <br><br>
+   <input type="submit" name="reg" value="Register">
+   <br>
+   If You Have Regiterd ? <a href="login.html">Login Here</a>
+   </form>
+   
+   </body>
+</html>
