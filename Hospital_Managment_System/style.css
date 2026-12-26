@@ -1,0 +1,181 @@
+/* =========================================================
+   Dessei General Hospital - Shared Stylesheet
+   One file used by every page so the whole system looks
+   the same everywhere and is easy to keep updated.
+   ========================================================= */
+
+* { box-sizing: border-box; }
+
+:root{
+  --dark: #0b1f3a;
+  --blue: #16468a;
+  --blue-light: #eaf1fb;
+  --green: #1f8a4c;
+  --red: #d1333f;
+  --gray-bg: #eef1f5;
+  --text: #1c2530;
+  --radius: 16px;
+}
+
+body{
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--gray-bg);
+  color: var(--text);
+}
+
+h1, h2, h3 { text-align: center; }
+
+/* ---------- top navigation ---------- */
+.nav{
+  background: var(--dark);
+  padding: 14px 18px;
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  flex-wrap: wrap;
+  z-index: 50;
+}
+.nav a{
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 10px;
+}
+.nav a:hover{ background: var(--blue); }
+
+/* ---------- footer ---------- */
+footer{
+  background: var(--dark);
+  color: #fff;
+  text-align: center;
+  padding: 14px;
+  margin-top: 40px;
+}
+
+/* ---------- generic card ---------- */
+.card{
+  background: #fff;
+  width: 90%;
+  max-width: 480px;
+  margin: 110px auto 30px auto;
+  padding: 24px;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(0,0,0,.12);
+  text-align: center;
+}
+.card h1, .card h2 { margin-top: 0; }
+
+/* ---------- search card ---------- */
+.search-card{
+  background: #fff;
+  width: 90%;
+  max-width: 420px;
+  margin: 110px auto 20px auto;
+  padding: 22px;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(0,0,0,.12);
+  text-align: center;
+}
+.search-card h3{ margin-top: 0; }
+.search-result{
+  background: var(--blue-light);
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 14px;
+  text-align: left;
+  font-weight: bold;
+}
+
+/* ---------- forms ---------- */
+form{ margin: 0; }
+input, select{
+  margin: 8px 0;
+  padding: 11px;
+  width: 90%;
+  max-width: 340px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid #c7ccd4;
+  font-weight: bold;
+  font-family: inherit;
+}
+input:focus, select:focus{
+  outline: none;
+  border: 2px solid var(--blue);
+}
+label-line{ display:block; margin-top: 10px; font-weight: bold; }
+
+button, .btn{
+  background: var(--blue);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 10px 4px;
+  text-decoration: none;
+  display: inline-block;
+  font-family: inherit;
+}
+button:hover, .btn:hover{ background: var(--dark); }
+.btn-green, .update-btn{ background: var(--green); }
+.btn-green:hover, .update-btn:hover{ background: #146138; }
+.btn-red, .delete-btn{ background: var(--red); }
+.btn-red:hover, .delete-btn:hover{ background: #9a1f28; }
+.btn-block{ display:block; width: 85%; margin: 10px auto; }
+
+.msg-error{ color: var(--red); font-weight: bold; }
+.msg-ok{ color: var(--green); font-weight: bold; }
+
+/* ---------- data table ---------- */
+.table-wrapper{
+  width: 94%;
+  max-width: 1150px;
+  margin: 20px auto 40px auto;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(0,0,0,.12);
+  background: #fff;
+}
+table{
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+}
+th{
+  background: var(--dark);
+  color: #fff;
+  padding: 12px;
+  white-space: nowrap;
+}
+td{
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #e3e6ea;
+}
+tr:hover td{ background: var(--blue-light); }
+.actions-cell{ display:flex; gap:6px; justify-content:center; flex-wrap:wrap; }
+.actions-cell button{ margin:2px; padding: 8px 12px; }
+
+/* ---------- edit table (update pages) ---------- */
+.edit-table{ width: 100%; }
+.edit-table td{ text-align: left; padding: 10px 8px; }
+.edit-table td:first-child{ font-weight: bold; width: 40%; }
+
+/* ---------- page top spacing helper ---------- */
+.page-title{ margin-top: 90px; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 480px){
+  .nav{ justify-content: center; padding: 10px; }
+  .nav a{ padding: 6px 10px; font-size: 14px; }
+  .card, .search-card{ margin-top: 130px; width: 92%; }
+  .page-title{ margin-top: 130px; font-size: 22px; }
+  input, select{ width: 92%; }
+}

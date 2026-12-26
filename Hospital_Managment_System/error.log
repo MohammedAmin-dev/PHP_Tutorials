@@ -1,0 +1,7 @@
+[23-Sep-2026 12:08:45 Africa/Addis_Ababa] PHP Warning:  Cannot modify header information - headers already sent by (output started at /storage/emulated/0/Xender/htdocs/hospital/conn.php:23) in /storage/emulated/0/Xender/htdocs/hospital/index.php on line 5
+[25-Dec-2026 20:56:55 Africa/Addis_Ababa] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /storage/emulated/0/Xender/htdocs/Advanced Programming/CRUD/conn.php:25
+Stack trace:
+#0 /storage/emulated/0/Xender/htdocs/Advanced Programming/CRUD/conn.php(25): mysqli->__construct('127.0.0.1', 'root', Object(SensitiveParameterValue))
+#1 /storage/emulated/0/Xender/htdocs/Advanced Programming/CRUD/index.php(2): include('/storage/emulat...')
+#2 {main}
+  thrown in /storage/emulated/0/Xender/htdocs/Advanced Programming/CRUD/conn.php on line 25
